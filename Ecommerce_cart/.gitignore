@@ -1,15 +1,37 @@
 # Virtual Environment
 myenv/
+venv/
+env/
 
 # Python cache files
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
-# Django database
+# Django files
+*.log
 db.sqlite3
+db.sqlite3-journal
 
-# Environment variables
+# Environment variables (secret keys, passwords)
 .env
+.env.*
 
-# VS Code settings
+# Django static files (if generated)
+staticfiles/
+media/
+
+# Migrations (optional)
+# Uncomment if you don't want to track migrations
+# */migrations/*
+
+# IDE files
 .vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
